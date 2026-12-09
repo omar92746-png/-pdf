@@ -32,7 +32,8 @@ jobs:
 
       - name: Setup App Icon and Dependencies
         run: |
-          convert 2f18523b-8821-424b-aed9-0a94682c491e.webp app_icon.png
+          sudo apt-get update && sudo apt-get install -y webp
+          dwebp 2f18523b-8821-424b-aed9-0a94682c491e.webp -o app_icon.png
           flutter pub add --dev flutter_launcher_icons
           printf "\nflutter_launcher_icons:\n  android: true\n  ios: false\n  image_path: \"app_icon.png\"\n" >> pubspec.yaml
           flutter pub get
