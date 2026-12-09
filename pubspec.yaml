@@ -1,0 +1,27 @@
+name: smart_pdf_suite
+description: "منصة الصور وملفات PDF الاحترافية (v3) - تحويل + ضغط + ZIP + إعدادات"
+publish_to: 'none'
+version: 3.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pdf: ^3.13.1
+  printing: ^5.15.1
+  image: ^4.13.1
+  archive: ^4.4.0
+  file_picker: ^13.0.0
+  share_plus: ^13.3.1
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
